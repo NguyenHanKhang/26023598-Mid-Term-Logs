@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-pwlyy1cs\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-66cmwcfc\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-iqrwdetc\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-q_fzvb85\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jh003ntr\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-cg8fk2iq\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vq3njt4a\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-j_fam1f5\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jmsj2jt0\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-s62chhq5\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #11 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-yu7gk6dj\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #12 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-r_xt8s0n\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #13 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_5iog3fz\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #14 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-n1wpqm9j\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?
+=== #15 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-g8jvbj76\main.py", line 2
+    While a:
+    ^^^^^
+SyntaxError: invalid syntax. Did you mean 'while'?

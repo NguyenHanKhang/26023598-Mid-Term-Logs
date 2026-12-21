@@ -1,0 +1,19 @@
+=== #1 ===
+Vo nghiem
+Vo nghiem
+=== #2 ===
+Vo nghiem
+=== #3 ===
+Nghiem x = 2.00
+=== #5 ===
+Nghiem x = 2.33
+=== #6 ===
+false
+=== #7 ===
+false
+=== #8 ===
+false
+=== #9 ===
+false
+=== #10 ===
+false

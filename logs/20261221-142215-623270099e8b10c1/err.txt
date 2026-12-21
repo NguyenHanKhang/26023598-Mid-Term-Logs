@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rtl86pqu\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rtl86pqu\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-23ospumt\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-23ospumt\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-q3slxhmi\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-q3slxhmi\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0qdsmhi5\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0qdsmhi5\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-b3l8fn81\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-b3l8fn81\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-92r2nqky\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-92r2nqky\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sv990wpc\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sv990wpc\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-j0mx3qlr\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-j0mx3qlr\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u5d8hixh\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u5d8hixh\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u1fy_p3t\main.py", line 25, in <module>
+    giai_phuong_trinh()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u1fy_p3t\main.py", line 2, in giai_phuong_trinh
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)

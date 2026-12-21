@@ -1,0 +1,48 @@
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9_1ulv__\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_8ic11bx\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vn_vzmas\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-cex2a_05\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-s43ks7e9\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2q0w6u2p\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ytfraqwx\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2ltcqwd1\main.py", line 11, in <module>
+    if is_prime(n):
+       ^^^^^^^^
+NameError: name 'is_prime' is not defined

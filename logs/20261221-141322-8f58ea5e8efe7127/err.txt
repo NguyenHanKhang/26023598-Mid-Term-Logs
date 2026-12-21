@@ -1,0 +1,6 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mhjx63md\main.py", line 18, in <module>
+    if x1<x2: # nghiệm 1 luôn
+       ^^^^^
+TypeError: '<' not supported between instances of 'complex' and 'complex'

@@ -1,0 +1,33 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jgwr29x7\main.py", line 23, in <module>
+    if x1<x2:
+          ^^
+NameError: name 'x2' is not defined. Did you mean: 'x1'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jpuyxn02\main.py", line 23, in <module>
+    if x1<x2:
+          ^^
+NameError: name 'x2' is not defined. Did you mean: 'x1'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-34ukmt_7\main.py", line 23, in <module>
+    if x1<x2:
+          ^^
+NameError: name 'x2' is not defined. Did you mean: 'x1'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-dm028fot\main.py", line 1, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vwk17z7c\main.py", line 1, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5im8bfol\main.py", line 1, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '0.5'

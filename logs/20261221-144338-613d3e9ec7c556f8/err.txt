@@ -1,0 +1,24 @@
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k_uh0_k7\main.py", line 7, in <module>
+    for i in range(2, int(n**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-y3dfhiri\main.py", line 7, in <module>
+    for i in range(2, int(n**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ovdx2n_w\main.py", line 7, in <module>
+    for i in range(2, int(n**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ofngvxq7\main.py", line 7, in <module>
+    for i in range(2, int(n**0.5) + 1):
+                      ~~~^^^^^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'

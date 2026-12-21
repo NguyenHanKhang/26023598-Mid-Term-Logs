@@ -1,0 +1,80 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-szvjo3o2\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0v6wwml_\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-bx5imi0b\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vxytsof9\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-acdzoyff\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-weqjo9ss\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-hopb_1oa\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rxbshytj\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k3_wbkn2\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-11q21j2y\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #11 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-msbl9dae\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #12 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7kwxexsl\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #13 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-i6h7nsqp\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #14 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u6fck3e8\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #15 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-432nltx6\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #16 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-a5gznvir\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #17 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-abdjuy3t\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #18 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k22op_76\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #19 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ccdc530c\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent
+=== #20 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-v2w12559\main.py", line 6
+    print(nums)
+IndentationError: unexpected indent

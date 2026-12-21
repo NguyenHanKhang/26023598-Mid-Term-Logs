@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-b34lo5az\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rfbu6f4l\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-reiixb5c\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-zyggt_sf\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-a2hd3ico\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u44n8z65\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-aerp1q7s\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3ppmlxb6\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-zqr_ja23\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tswfbb5g\main.py", line 21
+    print(f"Nghiem kep x = {x:.2f}")
+IndentationError: unexpected indent

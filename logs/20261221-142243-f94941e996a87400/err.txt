@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-92j3zvk0\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-92j3zvk0\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ol58lmt2\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ol58lmt2\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-o9os6j14\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-o9os6j14\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2rwhqnts\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2rwhqnts\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-a_49n1re\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-a_49n1re\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-s1kk4w08\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-s1kk4w08\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-il17xh0i\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-il17xh0i\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2hycf038\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2hycf038\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-26dpg6gm\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-26dpg6gm\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6cox8azc\main.py", line 25, in <module>
+    print (giaipt())
+           ~~~~~~^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6cox8azc\main.py", line 2, in giaipt
+    a, b, c = map(float, input().split())
+    ^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)

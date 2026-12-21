@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-uf4wm41r\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-bwrq9rsn\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mdx6zums\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-flqxn5x9\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-cw3_q1rf\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-cp5a59qb\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-90mfvizt\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ryfrvus1\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3yhzey1d\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-b39t_f6x\main.py", line 2
+    if a == 0:
+IndentationError: unexpected indent

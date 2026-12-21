@@ -1,0 +1,13 @@
+=== #1 ===
+Vo nghiem
+Vo nghiem
+=== #2 ===
+Vo nghiem
+=== #3 ===
+Nghiem x = 2.00
+=== #5 ===
+Nghiem x = 2.33
+=== #6 ===
+Nghiem x1 = 4.00, x2 = 2.00
+=== #7 ===
+Nghiem x1 = -0.88, x2 = -9.12

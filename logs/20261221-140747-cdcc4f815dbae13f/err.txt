@@ -1,0 +1,6 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mdp2cf81\main.py", line 17, in <module>
+    if int(x1) > int(x2):
+       ~~~^^^^
+TypeError: int() argument must be a string, a bytes-like object or a real number, not 'complex'

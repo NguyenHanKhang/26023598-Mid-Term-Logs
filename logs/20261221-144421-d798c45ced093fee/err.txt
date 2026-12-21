@@ -1,0 +1,48 @@
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-if5a23jo\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-bhm1bmpx\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1uixwz0b\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'complex' object cannot be interpreted as an integer
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8lh3kr44\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ueg0u39q\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ae7rm8z7\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'complex' object cannot be interpreted as an integer
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fwzh3jy0\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'complex' object cannot be interpreted as an integer
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-39ouxm9w\main.py", line 7, in <module>
+    for i in range(2, (n**0.5) + 1):
+             ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: 'complex' object cannot be interpreted as an integer

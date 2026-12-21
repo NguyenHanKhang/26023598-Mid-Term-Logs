@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0r_9m16c\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-44riu9bs\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-lg3ivao3\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-f71jrj2g\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-w1sywq3o\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jragzpk9\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vya8t1tl\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9tnv1xgs\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1xrrjuw3\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5o3uwa2w\main.py", line 3
+    def f(x):
+IndentationError: unexpected indent

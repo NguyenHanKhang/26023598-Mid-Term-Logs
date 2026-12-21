@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1e63vms0\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-t4y0a1fs\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7zppoab6\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9s1aph_8\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-c2w05v6o\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-x3ia2trc\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3hgnuu_g\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-gxm_l297\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-paqc2905\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wduo687d\main.py", line 14
+    a = (-b+delta**(1/2))/2a
+                          ^
+SyntaxError: invalid decimal literal
